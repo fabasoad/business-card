@@ -2,7 +2,7 @@
   "linter": {
     "enabled": true,
     "rules": {
-      "recommended": false,
+      "preset": "none",
       "a11y": "off",
       "complexity": {
         "noAdjacentSpacesInRegex": "error",
@@ -75,10 +75,30 @@
         "useGetterReturn": "error"
       }
     },
-    "includes": ["src/**"]
+    "includes": [
+      "src/**"
+    ]
   },
   "javascript": {
-    "globals": ["Atomics", "SharedArrayBuffer", "vi", "afterEach", "afterAll", "beforeAll", "beforeEach", "expect", "test", "describe"]
+    "globals": [
+      "Atomics",
+      "SharedArrayBuffer",
+      "vi",
+      "afterEach",
+      "afterAll",
+      "beforeAll",
+      "beforeEach",
+      "expect",
+      "test",
+      "describe"
+    ]
   },
-  "overrides": [{ "includes": ["**/*.spec.ts", "**/*.spec.tsx"] }]
+  "overrides": [
+    {
+      "includes": [
+        "**/*.spec.ts",
+        "**/*.spec.tsx"
+      ]
+    }
+  ]
 }

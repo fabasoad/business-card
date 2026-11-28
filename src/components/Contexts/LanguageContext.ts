@@ -47,11 +47,10 @@ export async function initLanguage(): Promise<string> {
         authorFullName: t('author.full-name'),
         authorJobTitle: t('author.job-title')
       })
-      document.documentElement.setAttribute(
-        'lang',
-        translate(window.localStorage.getItem('i18nextLng')!)
-      )
-      return window.localStorage.getItem('i18nextLng')!
+      const language: string =
+        window.localStorage.getItem('i18nextLng') ?? SupportedLocales.default.code
+      document.documentElement.setAttribute('lang', translate(language))
+      return language
     })
 }
 

@@ -1,13 +1,15 @@
 import { Locale } from './types'
 
+const DEFAULT_LOCALE: Locale = new Locale('gb')
+
 export default class SupportedLocales {
   static _items: Locale[] = [
-    new Locale('gb'),
+    DEFAULT_LOCALE,
     new Locale('jp'),
     new Locale('ua')
   ]
 
-  static default: Locale = SupportedLocales._items[0]!
+  static default: Locale = DEFAULT_LOCALE
 
   static find(code: string): Locale | undefined {
     return SupportedLocales._items.find((l: Locale) => l.code === code)

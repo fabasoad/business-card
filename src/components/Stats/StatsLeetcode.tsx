@@ -17,12 +17,12 @@ export default function StatsLeetcode({
   const { data, isLoading } = useFetchStats<LeetcodeService, LeetcodeStats>(
     () => new LeetcodeService({ totalSolved, totalEasy, totalMedium, totalHard })
   )
-  if (isLoading) {
+  if (isLoading || data === undefined) {
     return <LoadingSpinner />
   }
   return (
     <StatsCommon techName="leetcode" url="https://leetcode.com/fabasoad">
-      ✔️ {data!.totalSolved}
+      ✔️ {data.totalSolved}
     </StatsCommon>
   )
 }

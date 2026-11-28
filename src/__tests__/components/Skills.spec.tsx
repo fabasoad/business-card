@@ -71,6 +71,15 @@ describe('Skills', () => {
     ).toBeInTheDocument()
   })
 
+  test('should render Skills correctly when data is not loaded yet', () => {
+    useQueryMock.mockImplementation(() => ({ data: undefined, isLoading: false }))
+    const { container } = render(<Skills />)
+    testUseQuery()
+    expect(
+      container.querySelector('div[data-testid="LoadingSpinner-undefined-undefined"]')
+    ).toBeInTheDocument()
+  })
+
   test('should render Skills correctly while loading', () => {
     const data: Technology[] = [{
       name: 'testName',

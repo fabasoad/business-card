@@ -30,9 +30,9 @@ class DevMessageProducer {
 
   run() {
     if (this._timer == null) {
-      this._timer = setInterval(() => {
+      const timer: NodeJS.Timeout = setInterval(() => {
         if (this._counter >= this._messages.length) {
-          clearInterval(this._timer!)
+          clearInterval(timer)
           this._timer = null
           this._counter = 0
         } else {
@@ -40,6 +40,7 @@ class DevMessageProducer {
           this._counter++
         }
       }, 1500)
+      this._timer = timer
     }
   }
 }

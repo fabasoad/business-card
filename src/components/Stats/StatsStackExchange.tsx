@@ -16,12 +16,12 @@ export default function StatsStackExchange<T extends RemoteService<StackExchange
   factory, techName, url, icon
 }: StatsStackExchangeProps<T>) {
   const { data, isLoading } = useFetchStats<T, StackExchangeData>(factory)
-  if (isLoading) {
+  if (isLoading || data === undefined) {
     return <LoadingSpinner />
   }
   return (
     <StatsCommon techName={techName} url={url}>
-      {icon} {data!.reputation}
+      {icon} {data.reputation}
     </StatsCommon>
   )
 }

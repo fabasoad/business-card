@@ -4,8 +4,9 @@ import App404 from './components/App404'
 import AppWrapper from './components/AppWrapper'
 import LoadingSpinner from './components/LoadingSpinner'
 import { createRoot } from 'react-dom/client'
+import getRootElement from './scripts/rootElement'
 
-createRoot(document.getElementById('app')!).render(
+createRoot(getRootElement()).render(
   <React.Suspense fallback={<LoadingSpinner />}>
     <AppWrapper>
       <App404 />

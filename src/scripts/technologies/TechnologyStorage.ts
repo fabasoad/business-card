@@ -19,8 +19,6 @@ export default class TechnologyStorage {
   }
 
   findByName(name: string): Technology {
-    return this.provider.items.has(name)
-      ? this.provider.items.get(name)
-      : { name, title: name }
+    return this.provider.items.get(name) ?? { name, title: name }
   }
 }

@@ -17,7 +17,7 @@ export default function StatsLeetcode({
   const { data, isLoading } = useFetchStats<LeetcodeService, LeetcodeStats>(
     () => new LeetcodeService({ totalSolved, totalEasy, totalMedium, totalHard })
   )
-  if (isLoading) {
+  if (isLoading || data === undefined) {
     return <LoadingSpinner />
   }
   return (

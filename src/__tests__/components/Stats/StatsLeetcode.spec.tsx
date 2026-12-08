@@ -42,6 +42,14 @@ describe('StatsLeetcode', () => {
     ).toBeInTheDocument()
   })
 
+  test('should render StatsLeetcode correctly when data is not loaded yet', () => {
+    useFetchStatsSpy.mockImplementation(() => ({ data: undefined, isLoading: false }))
+    const { container } = render(<StatsLeetcode />)
+    expect(
+      container.querySelector('div[data-testid="LoadingSpinner-undefined-undefined"]')
+    ).toBeInTheDocument()
+  })
+
   test('should render StatsLeetcode correctly when loaded', () => {
     const expectedTotalSolved: number = randomNumber(1, 100)
     useFetchStatsSpy.mockImplementation(

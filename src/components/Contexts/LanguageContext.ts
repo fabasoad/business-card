@@ -47,11 +47,10 @@ export async function initLanguage(): Promise<string> {
         authorFullName: t('author.full-name'),
         authorJobTitle: t('author.job-title')
       })
-      document.documentElement.setAttribute(
-        'lang',
-        translate(window.localStorage.getItem('i18nextLng'))
-      )
-      return window.localStorage.getItem('i18nextLng')
+      const language: string =
+        window.localStorage.getItem('i18nextLng') ?? SupportedLocales.default.code
+      document.documentElement.setAttribute('lang', translate(language))
+      return language
     })
 }
 
@@ -59,7 +58,7 @@ export async function updateLanguage(v: string): Promise<string> {
   return i18n.changeLanguage(v).then(() => v)
 }
 
-const LanguageContext: Context<LanguageContextType> = createContext({
+const LanguageContext: Context<LanguageContextType> = createContext<LanguageContextType>({
   language: SupportedLocales.default.code,
   // biome-ignore lint/suspicious/noEmptyBlockStatements: Default value
   setLanguage: () => {}

@@ -18,7 +18,7 @@ describe('AboutMain', () => {
     expect(div).toBeInTheDocument()
     expect(
       div.querySelector(
-        'div.about-photo.col-md.d-flex.justify-content-center > img.about-photo--portrait.rounded-circle.img-thumbnail[src="test-file-stub"][alt="About me"][loading="lazy"]'
+        'div.about-photo.col-md.d-flex.justify-content-center > img.about-photo--portrait.rounded-circle.img-thumbnail[src="test-file-stub"][alt="author.full-name"][loading="lazy"]'
       )
     ).toBeInTheDocument()
     expect(

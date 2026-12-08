@@ -6,15 +6,7 @@ import { Trans, useTranslation } from 'react-i18next'
 export default function Header() {
   const { t } = useTranslation()
   return (
-    <header id="header" className="header row d-flex flex-md-row-reverse flex-lg-row-reverse align-items-center">
-      <div className="header__img-container col-md-5 col-lg-5">
-        <img
-          src={imgPortrait}
-          className="mx-lg-auto img-fluid"
-          alt="Portrait"
-          loading="lazy"
-        />
-      </div>
+    <header id="header" className="header row d-flex align-items-center">
       <div className="col-md-7 col-lg-7 pt-1">
         <h1><Trans t={t} values={{ authorGivenName: t('author.given-name') }}>header.title</Trans></h1>
         <h2 className="h5">{t('header.occupation')}</h2>
@@ -26,6 +18,14 @@ export default function Header() {
             {t('experience.title')}
           </Button>
         </div>
+      </div>
+      <div className="header__img-container col-md-5 col-lg-5">
+        <img
+          src={imgPortrait}
+          className="mx-lg-auto img-fluid"
+          alt={t('author.full-name')}
+          loading="lazy"
+        />
       </div>
     </header>
   )

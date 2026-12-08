@@ -1,4 +1,5 @@
 {
+  "back-to-top": "Повернутися догори",
   "404": {
     "text": {
       "1": "Ця сторінка не існує.",
@@ -129,13 +130,7 @@
   },
   "themes": {
     "light": "Світла",
-    "dark": "Темна",
-    "contrast": "Контрастна"
-  },
-  "font-sizes": {
-    "normal": "Звичайний",
-    "large": "Великий",
-    "x-large": "Дуже великий"
+    "dark": "Темна"
   },
   "title": "{{authorFullName}} :: {{authorJobTitle}}",
   "version": "Версія {{version}}",

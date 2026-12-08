@@ -1,7 +1,6 @@
 import * as React from 'react'
 import { Nav, Navbar } from 'react-bootstrap'
 import { useTranslation } from 'react-i18next'
-import FontSizeDropDown from './FontSizeDropDown'
 import LocaleDropDown from './LocaleDropDown'
 import MenuItem from './MenuItem'
 import ThemeDropDown from './ThemeDropDown'
@@ -52,7 +51,6 @@ export default function MenuMain() {
           </Nav>
           <Nav className="me-2">
             <ThemeDropDown />
-            <FontSizeDropDown />
             <LocaleDropDown />
           </Nav>
         </Navbar.Collapse>

@@ -13,11 +13,11 @@ describe('Header', () => {
 
   test('should render Header correctly', () => {
     const { container } = render(<Header />)
-    const divSelector = 'header#header.header.row.d-flex.flex-md-row-reverse.flex-lg-row-reverse.align-items-center'
+    const divSelector = 'header#header.header.row.d-flex.align-items-center'
     expect(container.querySelector(divSelector)!.children).toHaveLength(2)
     expect(
       container.querySelector<HTMLImageElement>(
-        `${divSelector} > div.header__img-container.col-md-5.col-lg-5 > img.mx-lg-auto.img-fluid[src="test-file-stub"][alt="Portrait"][loading="lazy"]`
+        `${divSelector} > div.header__img-container.col-md-5.col-lg-5 > img.mx-lg-auto.img-fluid[src="test-file-stub"][alt="author.full-name"][loading="lazy"]`
       )
     ).toBeInTheDocument()
     const divText = container.querySelector<HTMLDivElement>(

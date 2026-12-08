@@ -34,7 +34,7 @@ export function initTheme(): string {
 
   if (!isSupportedTheme(theme)) {
     theme = window.matchMedia('(prefers-color-scheme: dark)').matches
-      ? 'dark' : 'light'
+      ? SUPPORTED_THEMES[0] : SUPPORTED_THEMES[1]
   }
 
   if (!isSupportedTheme(window.localStorage.getItem('theme'))) {
@@ -48,7 +48,7 @@ export function initTheme(): string {
 }
 
 const ThemeContext: Context<ThemeContextType> = createContext<ThemeContextType>({
-  theme: 'light',
+  theme: SUPPORTED_THEMES[1],
   // biome-ignore lint/suspicious/noEmptyBlockStatements: Default value
   setTheme: () => {}
 })

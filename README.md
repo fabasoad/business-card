@@ -1,7 +1,8 @@
 # My personal website
 
 [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/StandWithUkraine.svg)](https://stand-with-ukraine.pp.ua)
-![Unit Tests](https://github.com/fabasoad/business-card/workflows/Unit%20Tests/badge.svg)
+![unit-tests](https://github.com/fabasoad/business-card/actions/workflows/unit-tests.yml/badge.svg)
+![accessibility](https://github.com/fabasoad/business-card/actions/workflows/accessibility.yml/badge.svg)
 ![security-dast](https://github.com/fabasoad/business-card/actions/workflows/security-dast.yml/badge.svg)
 ![security-sast](https://github.com/fabasoad/business-card/actions/workflows/security-sast.yml/badge.svg)
 ![linting](https://github.com/fabasoad/business-card/actions/workflows/linting.yml/badge.svg)

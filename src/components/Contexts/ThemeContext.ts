@@ -7,8 +7,12 @@ type ThemeContextType = {
 
 export const SUPPORTED_THEMES = ['dark', 'light']
 
+function isSupportedTheme(theme: string | null): theme is string {
+  return theme != null && SUPPORTED_THEMES.includes(theme)
+}
+
 export function updateThemeInHtml(v: string) {
-  document.querySelector('html').setAttribute('data-theme', v)
+  document.documentElement.setAttribute('data-theme', v)
 }
 
 export function updateThemeInLocalStorage(v: string) {
@@ -16,7 +20,7 @@ export function updateThemeInLocalStorage(v: string) {
 }
 
 export function initTheme(): string {
-  let theme = window.localStorage.getItem('theme')
+  let theme: string | null = window.localStorage.getItem('theme')
   if (theme != null) {
     theme = theme.substring(
       theme.startsWith('"') ? 1 : 0,
@@ -24,28 +28,26 @@ export function initTheme(): string {
     )
   }
 
-  if (!SUPPORTED_THEMES.includes(theme)) {
-    theme = document.querySelector('html').getAttribute('data-theme')
+  if (!isSupportedTheme(theme)) {
+    theme = document.documentElement.getAttribute('data-theme')
   }
 
-  if (!SUPPORTED_THEMES.includes(theme)) {
+  if (!isSupportedTheme(theme)) {
     theme = window.matchMedia('(prefers-color-scheme: dark)').matches
       ? SUPPORTED_THEMES[0] : SUPPORTED_THEMES[1]
   }
 
-  if (!window.localStorage.getItem('theme')
-    || !SUPPORTED_THEMES.includes(window.localStorage.getItem('theme'))) {
+  if (!isSupportedTheme(window.localStorage.getItem('theme'))) {
     updateThemeInLocalStorage(theme)
   }
 
-  if (!document.querySelector('html').getAttribute('data-theme')
-    || !SUPPORTED_THEMES.includes(document.querySelector('html').getAttribute('data-theme'))) {
+  if (!isSupportedTheme(document.documentElement.getAttribute('data-theme'))) {
     updateThemeInHtml(theme)
   }
   return theme
 }
 
-const ThemeContext: Context<ThemeContextType> = createContext({
+const ThemeContext: Context<ThemeContextType> = createContext<ThemeContextType>({
   theme: SUPPORTED_THEMES[1],
   // biome-ignore lint/suspicious/noEmptyBlockStatements: Default value
   setTheme: () => {}

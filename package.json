@@ -11,6 +11,7 @@
     "start:web": "PUBLIC_PATH=../dist nodemon --watch ./server server/app.js",
     "test": "vitest run --coverage --reporter=json --outputFile=vitest-report.json",
     "test:a11y": "playwright test",
+    "typecheck": "tsc --noEmit",
     "clean": "rm -rf coverage && rm -rf temp",
     "clean:unsafe": "rm -f pnpm-lock.yaml && rm -rf node_modules"
   },
@@ -30,21 +31,21 @@
   "license": "ISC",
   "devDependencies": {
     "@axe-core/playwright": "~4.14.0",
-    "@biomejs/biome": "~2.6.8",
+    "@biomejs/biome": "~2.6.9",
     "@playwright/test": "~1.65.1",
     "@testing-library/dom": "~10.4.2",
     "@testing-library/jest-dom": "~8.0.0",
     "@testing-library/react": "~16.3.3",
-    "@types/node": "~26.6.6",
-    "@types/react": "~19.3.0",
+    "@types/node": "~26.6.11",
+    "@types/react": "~19.3.3",
     "@types/react-dom": "~19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
-    "@vitest/coverage-v8": "~5.1.1",
+    "@vitest/coverage-v8": "~5.1.2",
     "bootstrap": "~5.3.9",
     "express": "~5.3.0",
     "express-rate-limit": "~8.7.5",
-    "humanize-duration": "~3.35.1",
-    "i18next": "~27.2.2",
+    "humanize-duration": "~3.36.1",
+    "i18next": "~27.2.10",
     "jsdom": "~31.0.1",
     "nodemon": "~3.1.14",
     "react": "~19.3.1",
@@ -52,14 +53,14 @@
     "react-i18next": "~18.0.3",
     "sass": "~1.108.2",
     "typescript": "~7.0.2",
-    "vite": "~8.3.8",
-    "vitest": "~5.1.1"
+    "vite": "~8.4.0",
+    "vitest": "~5.1.2"
   },
   "dependencies": {
     "@octokit/rest": "~22.0.1",
-    "@tanstack/react-query": "~5.108.1",
-    "posthog-js": "~1.453.0",
+    "@tanstack/react-query": "~5.108.4",
+    "posthog-js": "~1.457.12",
     "react-bootstrap": "~2.10.10"
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.26.0"
 }

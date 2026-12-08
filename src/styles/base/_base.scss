@@ -107,3 +107,12 @@ a:hover {
     font-family: 'HackGen-ExtraBold', 'JetBrainsMono-Medium', Helvetica, Arial, sans-serif;
   }
 }
+
+// Font size switch (see FontSizeContext): scales every rem-based size.
+html[data-font-size="large"] {
+  font-size: 18px;
+}
+
+html[data-font-size="x-large"] {
+  font-size: 20px;
+}

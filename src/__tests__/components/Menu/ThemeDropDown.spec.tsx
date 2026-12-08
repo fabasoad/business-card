@@ -17,7 +17,7 @@ describe('ThemeDropDown', () => {
   })
 
   test.each(
-    ['dark', 'light', 'contrast']
+    ['dark', 'light']
   )('should render ThemeDropDown correctly when theme is %s', (theme: string) => {
     useThemeContextSpy.mockImplementation(() => ({ theme }))
     const { container } = render(<ThemeDropDown />)

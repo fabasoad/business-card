@@ -36,11 +36,6 @@ describe('ThemeContext', () => {
     expect(document.documentElement.getAttribute('data-theme')).toBe('dark')
   })
 
-  test('initTheme should return the contrast theme stored in localStorage', () => {
-    window.localStorage.setItem('theme', 'contrast')
-    expect(initTheme()).toBe('contrast')
-  })
-
   test('initTheme should unquote the theme stored in localStorage', () => {
     window.localStorage.setItem('theme', '"light"')
     expect(initTheme()).toBe('light')

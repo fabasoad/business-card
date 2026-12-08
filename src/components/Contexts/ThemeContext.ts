@@ -5,7 +5,7 @@ type ThemeContextType = {
   setTheme: (language: string) => void
 }
 
-export const SUPPORTED_THEMES = ['dark', 'light', 'contrast']
+export const SUPPORTED_THEMES = ['dark', 'light']
 
 function isSupportedTheme(theme: string | null): theme is string {
   return theme != null && SUPPORTED_THEMES.includes(theme)

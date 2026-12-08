@@ -15,7 +15,7 @@ export default function ThemeImage({ className, imgLight, imgDark, alt, title }:
   return (
     <img
       className={className}
-      src={theme === 'light' ? imgLight : (imgDark ?? imgLight)}
+      src={theme === 'dark' ? (imgDark ?? imgLight) : imgLight}
       alt={alt}
       title={title}
       loading="lazy"

@@ -9,7 +9,7 @@ export default function Resume() {
     <Section id="resume">
       <Col className="text-center">
         <Trans t={t} i18nKey="resume.body">
-          To download my resume please go to my <a href="https://www.linkedin.com/in/yevhenfabizhevskyi/" target="_blank" rel="noreferrer">LinkedIn page</a> and choose More → Save to PDF
+          To download my resume please go to my <a href="https://www.linkedin.com/in/yevhenfabizhevskyi/" target="_blank" rel="noreferrer">LinkedIn page</a> and choose More (⋯) → Save to PDF
         </Trans>
       </Col>
     </Section>

@@ -13,7 +13,7 @@ describe('FooterMain', () => {
   test('should render FooterMain correctly', () => {
     const { container } = render(<FooterMain />)
     const div = container.querySelector<HTMLDivElement>(
-      'div#contacts.footer.text-center'
+      'footer#contacts.footer.text-center'
     )!
     expect(div.children).toHaveLength(4)
     expect(

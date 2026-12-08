@@ -41,7 +41,7 @@ export default function AboutMain() {
           <img
             className="about-photo--portrait img-thumbnail rounded-circle"
             src={imgPortraitSm}
-            alt="About me"
+            alt={t('author.full-name')}
             loading="lazy"
           />
         </Col>

@@ -22,16 +22,21 @@ export default function Skills() {
       <Row>
         <React.Suspense fallback={<LoadingSpinner />}>
           <Col className="skills-list text-center">
-            {
-              data.map((t: Technology) => <ThemeImage
-                key={`skill-${t.name}`}
-                className="m-4"
-                imgLight={t.imgLight}
-                imgDark={t.imgDark}
-                alt={t.name}
-                title={t.title}
-              />)
-            }
+            <ul className="list-unstyled">
+              {
+                data.map((t: Technology) => (
+                  <li key={`skill-${t.name}`} className="d-inline-block">
+                    <ThemeImage
+                      className="m-4"
+                      imgLight={t.imgLight}
+                      imgDark={t.imgDark}
+                      alt={t.name}
+                      title={t.title}
+                    />
+                  </li>
+                ))
+              }
+            </ul>
           </Col>
         </React.Suspense>
       </Row>

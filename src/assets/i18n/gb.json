@@ -1,4 +1,5 @@
 {
+  "back-to-top": "Back to top",
   "404": {
     "text": {
       "1": "This page does not exist.",
@@ -119,7 +120,7 @@
   "month": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
   "resume": {
     "title": "Resume",
-    "body": "To download my resume please go to my <1>LinkedIn page</1> and choose Resources → Save to PDF"
+    "body": "To download my resume please go to my <1>LinkedIn page</1> and choose More (⋯) → Save to PDF"
   },
   "skills": {
     "title": "Skills"

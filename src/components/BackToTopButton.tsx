@@ -1,6 +1,8 @@
 import * as React from 'react'
+import { useTranslation } from 'react-i18next'
 
 export default function BackToTopButton() {
+  const { t } = useTranslation()
   const [isVisible, setIsVisible] = React.useState<boolean>(false)
 
   window.addEventListener(
@@ -19,6 +21,6 @@ export default function BackToTopButton() {
   }
 
   return (
-    <a onClick={handleClick} className={(isVisible ? 'show ' : '') + 'back-to-top'}></a>
+    <a href="#header" aria-label={t('back-to-top')} onClick={handleClick} className={(isVisible ? 'show ' : '') + 'back-to-top'}></a>
   )
 }

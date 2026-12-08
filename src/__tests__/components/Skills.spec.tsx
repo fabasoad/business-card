@@ -90,7 +90,7 @@ describe('Skills', () => {
     useQueryMock.mockImplementation(() => ({ data, isLoading: false }))
     const { container } = render(<Skills />)
     testUseQuery()
-    const selector = 'div[data-testid="Section-skills"] > div.row > div.skills-list.col.text-center > div'
+    const selector = 'div[data-testid="Section-skills"] > div.row > div.skills-list.col.text-center > ul.list-unstyled > li.d-inline-block > div'
     expect(container.querySelectorAll(selector)).toHaveLength(data.length)
     expect(
       container.querySelector(`${selector}[data-testid="ThemeImage-${data[0].name}"]`)

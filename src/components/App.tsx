@@ -32,18 +32,20 @@ export default function App() {
     <QueryClientProvider client={new QueryClient()}>
       <ThemeContext.Provider value={{ theme, setTheme: switchTheme }}>
         <div className="font-regular">
-          <BackToTopButton />
           <Header />
           <MenuMain />
-          <AboutMain />
-          <StatsMain />
-          <Resume />
-          <Skills />
-          <ExperienceMain />
-          <EducationMain />
-          <CertificatesMain />
-          <LanguagesMain />
-          <Badges />
+          <main>
+            <BackToTopButton />
+            <AboutMain />
+            <StatsMain />
+            <Resume />
+            <Skills />
+            <ExperienceMain />
+            <EducationMain />
+            <CertificatesMain />
+            <LanguagesMain />
+            <Badges />
+          </main>
           <FooterMain />
         </div>
       </ThemeContext.Provider>

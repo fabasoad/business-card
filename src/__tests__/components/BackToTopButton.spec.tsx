@@ -7,7 +7,10 @@ import BackToTopButton from '../../components/BackToTopButton'
 describe('BackToTopButton', () => {
   test('should render BackToTopButton correctly', () => {
     const { container } = render(<BackToTopButton />)
-    expect(container.querySelector('a.back-to-top')).toBeInTheDocument()
+    const link = container.querySelector('a.back-to-top')!
+    expect(link).toBeInTheDocument()
+    expect(link).toHaveAttribute('href', '#header')
+    expect(link).toHaveAttribute('aria-label', 'back-to-top')
   })
 
   test('should scroll to top', () => {

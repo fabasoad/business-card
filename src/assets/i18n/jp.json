@@ -129,7 +129,13 @@
   },
   "themes": {
     "light": "光",
-    "dark": "闇"
+    "dark": "闇",
+    "contrast": "コントラスト"
+  },
+  "font-sizes": {
+    "normal": "通常",
+    "large": "大",
+    "x-large": "特大"
   },
   "title": "{{authorFullName}} :: {{authorJobTitle}}",
   "version": "バージョン{{version}}",

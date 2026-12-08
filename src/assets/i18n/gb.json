@@ -129,7 +129,13 @@
   },
   "themes": {
     "light": "Light",
-    "dark": "Dark"
+    "dark": "Dark",
+    "contrast": "Contrast"
+  },
+  "font-sizes": {
+    "normal": "Normal",
+    "large": "Large",
+    "x-large": "Extra large"
   },
   "title": "{{authorFullName}} :: {{authorJobTitle}}",
   "version": "Version {{version}}",

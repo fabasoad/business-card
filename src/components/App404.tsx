@@ -32,9 +32,9 @@ export default function App404({ redirectUrl = BaseConstants.BASE_URL }: App404P
   const { i18n, t } = useTranslation()
 
   return (
-    <Container className={`d-flex font-regular font-${i18n.language === 'jp' ? '' : 'non-'}jp`}>
+    <Container as="main" className={`d-flex font-regular font-${i18n.language === 'jp' ? '' : 'non-'}jp`}>
       <Row>
-        <Col>{t('404.text.1')}</Col>
+        <Col><h1 className="fs-6 fw-normal">{t('404.text.1')}</h1></Col>
         <Col>
           <span className="blinker-prefix"></span>
           {/* JP: 画面をクリックして続ける */}

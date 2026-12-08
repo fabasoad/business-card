@@ -13,7 +13,7 @@ describe('Header', () => {
 
   test('should render Header correctly', () => {
     const { container } = render(<Header />)
-    const divSelector = 'div#header.header.row.d-flex.flex-md-row-reverse.flex-lg-row-reverse.align-items-center'
+    const divSelector = 'header#header.header.row.d-flex.flex-md-row-reverse.flex-lg-row-reverse.align-items-center'
     expect(container.querySelector(divSelector)!.children).toHaveLength(2)
     expect(
       container.querySelector<HTMLImageElement>(
@@ -24,7 +24,7 @@ describe('Header', () => {
       `${divSelector} > div.col-md-7.col-lg-7.pt-1`
     )!
     expect(divText.querySelector('h1')).toBeInTheDocument()
-    expect(divText.querySelector('h5')).toHaveTextContent('header.occupation')
+    expect(divText.querySelector('h2.h5')).toHaveTextContent('header.occupation')
     testButton(divText, 'about-me')
     testButton(divText, 'experience')
   })

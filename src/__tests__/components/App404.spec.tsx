@@ -17,10 +17,11 @@ describe('App404', () => {
 
     const { container } = render(<App404 />)
     const cols = container.querySelectorAll(
-      `div.container.d-flex.font-regular.font-${code === 'jp' ? '' : 'non-'}jp > div.row > div.col`
+      `main.container.d-flex.font-regular.font-${code === 'jp' ? '' : 'non-'}jp > div.row > div.col`
     )
     expect(cols).toHaveLength(3)
     expect(cols.item(0)).toHaveTextContent('404.text.1')
+    expect(cols.item(0).querySelector('h1')).toHaveTextContent('404.text.1')
     expect(cols.item(1).querySelector('span.blinker-prefix')).toBeInTheDocument()
     expect(cols.item(1)).toHaveTextContent('404.text.2')
     expect(

@@ -123,3 +123,52 @@ $xxl-breakpoint: 1400px;
   --certificate-foreground-primary-color: #a7d9c1;
   --certificate-foreground-secondary-color: #61bc94;
 }
+
+[data-theme="contrast"] {
+  --global-foreground-secondary-color: #ffffff;
+  --global-foreground-hover-color: #ffff00;
+
+  --margin-lane-background-color: #000000;
+  --margin-lane-title-color: #ffff00;
+  --margin-lane-foreground-primary-color: #ffffff;
+  --margin-lane-foreground-secondary-color: #ffffff;
+  --margin-lane-foreground-active-color: #ffff00;
+  --margin-lane-foreground-focus-color: #ffff00;
+  --margin-lane-foreground-hover-color: #ffff00;
+
+  --error-background-color: #000000;
+  --error-foreground-primary-color: #ffffff;
+  --error-foreground-secondary-color: #ffff00;
+  --error-foreground-hover-color: #ffff00;
+
+  --header-background-color: #000000;
+  --header-foreground-primary-color: #ffffff;
+  --header-foreground-secondary-color: #ffff00;
+  --header-foreground-active-background-color: #ffff00;
+  --header-foreground-active-color: #000000;
+  --header-foreground-focus-background-color: #ffff00;
+  --header-foreground-focus-color: #000000;
+  --header-foreground-hover-background-color: #ffff00;
+  --header-foreground-hover-color: #000000;
+
+  --loader-dark-background-color: #000000;
+  --loader-light-background-color: #ffffff;
+
+  --section-background-color: #000000;
+  --section-title-color: #ffff00;
+  --section-foreground-primary-color: #ffffff;
+  --section-foreground-secondary-color: #ffff00;
+  --section-foreground-active-color: #ffff00;
+  --section-foreground-focus-color: #ffff00;
+  --section-foreground-hover-color: #ffff00;
+
+  --section-about-me-photo-background-color: #000000;
+
+  --section-languages-color: #ffff00;
+  --section-languages-hover-color: #ffffff;
+
+  --certificate-background-color: #000000;
+  --certificate-border-color: #ffffff;
+  --certificate-foreground-primary-color: #ffffff;
+  --certificate-foreground-secondary-color: #ffff00;
+}

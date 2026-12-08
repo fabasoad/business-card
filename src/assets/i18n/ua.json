@@ -129,7 +129,13 @@
   },
   "themes": {
     "light": "Світла",
-    "dark": "Темна"
+    "dark": "Темна",
+    "contrast": "Контрастна"
+  },
+  "font-sizes": {
+    "normal": "Звичайний",
+    "large": "Великий",
+    "x-large": "Дуже великий"
   },
   "title": "{{authorFullName}} :: {{authorJobTitle}}",
   "version": "Версія {{version}}",

@@ -56,8 +56,8 @@
   "dependencies": {
     "@octokit/rest": "~22.0.1",
     "@tanstack/react-query": "~5.108.4",
-    "posthog-js": "~1.456.0",
+    "posthog-js": "~1.457.12",
     "react-bootstrap": "~2.10.10"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.26.0"
 }

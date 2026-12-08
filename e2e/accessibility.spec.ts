@@ -43,4 +43,3 @@ for (const path of ['/', '/404.html']) {
     ).toEqual([])
   })
 }
-

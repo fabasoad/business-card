@@ -24,27 +24,17 @@ body {
     color: $white;
     text-align: center;
 
+    a {
+      color: $white;
+
+      &:hover,
+      &:focus {
+        color: $orange;
+      }
+    }
+
     .blinker {
       animation: blinker 0.7s linear infinite;
     }
-
-    .blinker-prefix::before {
-      content: 'Tap';
-      @media only screen and (min-width: $small-desktop-breakpoint) {
-        content: 'Click';
-      }
-    }
-  }
-
-  div[data-redirecting="true"] {
-    display: block;
-  }
-
-  span[data-redirecting="true"] {
-    display: inline;
-  }
-
-  [data-redirecting="false"] {
-    display: none;
   }
 }

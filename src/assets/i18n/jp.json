@@ -120,7 +120,7 @@
   "month": ["一月", "二月", "三月", "四月", "五月", "六月", "七月", "八月", "九月", "十月", "十一月", "十二月"],
   "resume": {
     "title": "履歴書",
-    "body": "私の履歴書をダウンロードするには、<1>LinkedInページ</1>にアクセスし、「その他」（⋯）→「PDFとして保存」を選択してください。"
+    "body": "私の履歴書をダウンロードするには、<1>LinkedInページ</1>にアクセスし、「リソース」→「PDFとして保存」を選択してください。"
   },
   "skills": {
     "title": "スキル"
@@ -130,7 +130,13 @@
   },
   "themes": {
     "light": "光",
-    "dark": "闇"
+    "dark": "闇",
+    "contrast": "コントラスト"
+  },
+  "font-sizes": {
+    "normal": "通常",
+    "large": "大",
+    "x-large": "特大"
   },
   "title": "{{authorFullName}} :: {{authorJobTitle}}",
   "version": "バージョン{{version}}",

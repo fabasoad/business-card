@@ -43,3 +43,22 @@ for (const path of ['/', '/404.html']) {
     ).toEqual([])
   })
 }
+
+test('built site / in the high-contrast theme has no axe violations', async ({
+  page
+}) => {
+  // Preselect the contrast theme before the app boots.
+  await page.addInitScript(() => {
+    window.localStorage.setItem('theme', 'contrast')
+  })
+  await page.goto('/', { waitUntil: 'domcontentloaded' })
+  await page.waitForSelector('#app > *')
+  await page.waitForTimeout(2000)
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'contrast')
+
+  const violations = await analyze(page)
+  expect(
+    violations,
+    `Axe violations on / (contrast theme):\n${formatViolations(violations)}`
+  ).toEqual([])
+})

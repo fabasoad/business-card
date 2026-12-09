@@ -120,7 +120,7 @@
   "month": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
   "resume": {
     "title": "Resume",
-    "body": "To download my resume please go to my <1>LinkedIn page</1> and choose More (⋯) → Save to PDF"
+    "body": "To download my resume please go to my <1>LinkedIn page</1> and choose Resources → Save to PDF"
   },
   "skills": {
     "title": "Skills"
@@ -130,7 +130,13 @@
   },
   "themes": {
     "light": "Light",
-    "dark": "Dark"
+    "dark": "Dark",
+    "contrast": "Contrast"
+  },
+  "font-sizes": {
+    "normal": "Normal",
+    "large": "Large",
+    "x-large": "Extra large"
   },
   "title": "{{authorFullName}} :: {{authorJobTitle}}",
   "version": "Version {{version}}",

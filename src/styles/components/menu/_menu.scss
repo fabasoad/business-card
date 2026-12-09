@@ -56,8 +56,10 @@
 
 #basic-navbar-nav {
   justify-content: space-between;
+  flex-wrap: wrap;
 
   .navbar-nav {
+    flex-wrap: wrap;
     .dropdown {
       font-size: 0.9rem;
       line-break: anywhere;

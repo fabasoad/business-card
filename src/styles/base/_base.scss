@@ -116,3 +116,10 @@ html[data-font-size="large"] {
 html[data-font-size="x-large"] {
   font-size: 20px;
 }
+
+// Visible keyboard focus everywhere: the per-component :focus rules only
+// change colors, which is not enough to follow keyboard navigation.
+:focus-visible {
+  outline: 0.125rem solid currentColor;
+  outline-offset: 0.125rem;
+}

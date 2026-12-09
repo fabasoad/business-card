@@ -17,7 +17,7 @@ export default function LoadingSpinner({ background = 'light', color }: LoadingS
   return (
     <div className={`loader-${background} d-flex justify-content-center`}>
       <div className={`spinner-border text-${color}`} role="status">
-        <span className="sr-only">Loading...</span>
+        <span className="visually-hidden">Loading...</span>
       </div>
     </div>
   )

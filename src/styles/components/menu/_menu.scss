@@ -34,9 +34,6 @@
       font-size: 1.2rem;
     }
 
-    &:focus {
-      outline: 0;
-    }
   }
 
   .navbar-toggler {
@@ -44,13 +41,6 @@
     font-size: 1rem;
     padding: 0.25rem 0.37rem;
 
-    &:focus {
-      outline: 0;
-    }
-
-    &:active {
-      outline: 0;
-    }
   }
 }
 
@@ -87,7 +77,6 @@
       letter-spacing: 1px;
       text-transform: uppercase;
       transition: background .3s ease-in-out;
-      outline: 0;
 
       i {
         margin: 0 0.3rem 0 0.5rem;

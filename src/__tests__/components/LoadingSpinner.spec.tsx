@@ -14,7 +14,7 @@ describe('LoadingSpinner', () => {
 
       const { container } = render(<LoadingSpinner color={color as any} />)
       expect(
-        container.querySelector(`div.loader-light.d-flex.justify-content-center > div.spinner-border.text-${color}[role="status"] > span.sr-only`)
+        container.querySelector(`div.loader-light.d-flex.justify-content-center > div.spinner-border.text-${color}[role="status"] > span.visually-hidden`)
       ).toHaveTextContent('Loading...')
     }
   )
@@ -27,7 +27,7 @@ describe('LoadingSpinner', () => {
 
       const { container } = render(<LoadingSpinner />)
       expect(
-        container.querySelector(`div.loader-light.d-flex.justify-content-center > div.spinner-border.text-${expectedColor}[role="status"] > span.sr-only`)
+        container.querySelector(`div.loader-light.d-flex.justify-content-center > div.spinner-border.text-${expectedColor}[role="status"] > span.visually-hidden`)
       ).toHaveTextContent('Loading...')
     }
   )
@@ -40,7 +40,7 @@ describe('LoadingSpinner', () => {
 
       const { container } = render(<LoadingSpinner background={background as any} />)
       expect(
-        container.querySelector(`div.loader-${background}.d-flex.justify-content-center > div.spinner-border.text-light[role="status"] > span.sr-only`)
+        container.querySelector(`div.loader-${background}.d-flex.justify-content-center > div.spinner-border.text-light[role="status"] > span.visually-hidden`)
       ).toHaveTextContent('Loading...')
     }
   )

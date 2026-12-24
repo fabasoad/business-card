@@ -20,6 +20,10 @@ updates:
     directory: "/"
     multi-ecosystem-group: "common"
     patterns: ["*"]
+    ignore:
+      # Sass 2 removes the global functions (e.g. red()) Bootstrap 5.3 relies on
+      - dependency-name: "sass"
+        versions: [">=2.0.0"]
     cooldown:
       default-days: 3
 

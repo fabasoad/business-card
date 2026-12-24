@@ -24,7 +24,7 @@ export default defineConfig({
   plugins: [react(), assetStub()],
   resolve: {
     alias: {
-      'react-i18next': path.resolve(__dirname, 'src/__tests__/__mocks__/react-i18next.tsx')
+      'react-i18next': path.resolve(import.meta.dirname, 'src/__tests__/__mocks__/react-i18next.tsx')
     }
   },
   css: {

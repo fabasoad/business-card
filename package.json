@@ -1,6 +1,7 @@
 {
   "name": "business-card",
   "version": "3.2.6",
+  "type": "module",
   "description": "Yevhen Fabizhevskyi's personal website.",
   "homepage": "https://fabasoad.github.io/business-card/",
   "scripts": {

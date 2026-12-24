@@ -4,4 +4,4 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - minimatch@11.0.11
 overrides:
-  "minimatch@<=11.0.7": "~11.0.11"
+  "minimatch@<=11.0.7": "~11.0.22"

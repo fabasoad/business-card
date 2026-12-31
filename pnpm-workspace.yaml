@@ -1,7 +1,3 @@
 allowBuilds:
   '@parcel/watcher': true
   core-js: true
-minimumReleaseAgeExclude:
-  - minimatch@11.0.11
-overrides:
-  "minimatch@<=11.0.7": "~11.0.22"
